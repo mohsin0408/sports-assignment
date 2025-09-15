@@ -46,6 +46,9 @@ nav ul li {
 nav ul li a {
   color: #26262699;
 }
+nav ul li a:hover {
+  color: #000;
+}
 
 nav ul li a.active {
   color: #262626;
